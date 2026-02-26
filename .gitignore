@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 生成された出力フォルダ（動画・文字起こし・要約）
+*/video.mp4
+*/audio.wav
+*/transcript.json
+*/transcript.txt
+*/screenshots/
+
+# 一時ファイル
+_tmp_download/
+*.wav
+*.mp4
